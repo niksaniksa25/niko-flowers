@@ -1,2 +1,1 @@
-# niko-flowers
-Niko's Flowers — floral storefront concept and bouquet finder
+Niko's Flowers — portfolio concept. Local-only catalog editor; GitHub account required for publishing changes. Rule-based chatbot and selection tool. Illustrative Unsplash photographs by Bonnie Kittle, Evelien Van Den Brink, Alina Lutskovska, Patrick Langwallner and Rebecca Chandler. Other images original SVG illustrations.
